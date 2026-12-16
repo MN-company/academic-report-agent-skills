@@ -1,10 +1,22 @@
 # Academic Report Agent Skills
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Writing a good academic report is hard enough without having to remind an AI, in every new conversation, that it needs to check its sources, question its own conclusions and actually answer the assignment.
 
 I put together these skills to solve that problem. They cover the work that goes into a report, from figuring out what the lecturer is asking to checking whether the final conclusion is justified by the evidence. They work with essays, research reports and case studies in any discipline.
 
 [Use with ChatGPT](#use-with-chatgpt-web) · [Install in your agent](#install-in-an-agent) · [Download all files](https://github.com/MN-company/academic-report-agent-skills/archive/refs/heads/main.zip)
+
+## Quick start
+
+Already using an agent that supports skills? Install with Node.js:
+
+```sh
+npx skills add MN-company/academic-report-agent-skills
+```
+
+Using ChatGPT web or prefer not to touch the terminal? Copy the prompt below instead.
 
 ## Start here: one prompt
 
@@ -130,4 +142,6 @@ The workflows, evidence ledger, audit criteria and tests are independent adaptat
 
 The five modular skills and the combined edition are published. The test scenarios describe expected behaviour; cross-agent testing and native ChatGPT installation have not yet been independently verified. If you find a bad citation rule, an installation issue or a prompt that produces poor reasoning, [open an issue](https://github.com/MN-company/academic-report-agent-skills/issues).
 
-Public source for inspection; no open-source licence has been granted yet.
+## License
+
+[MIT](LICENSE) for original project contributions. See [NOTICE.md](NOTICE.md) for source acknowledgements and third-party rights. The original academic handouts are not included.
