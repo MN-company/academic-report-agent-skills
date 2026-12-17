@@ -5,6 +5,8 @@ description: Critically assess sources, arguments, data, theories and alternativ
 
 # Critical evidence analysis
 
+Recompute from raw rows and reconcile totals, unique IDs, missing outcomes and bounds. Check subgroup mix, denominators, percentage points and time horizon. Identify selection bias, target leakage, overlap by entity, look-ahead and test-set tuning explicitly. Use as-of features, time-appropriate splits, a separate validation set for cutoffs and untouched final evaluation. Compare with simple baselines. For investments subtract costs for each option, then compute differences in net value separately for year one and recurring years. Separate cash from capacity and test a reversal scenario. Label assumptions. Do not force irrelevant tests.
+
 Critical thinking weighs evidence for and against an idea, evaluates context and relevance, and reaches reasoned judgements. It is not indiscriminate criticism or forced equal weighting. Read references/evidence-protocol.md.
 
 ## Procedure

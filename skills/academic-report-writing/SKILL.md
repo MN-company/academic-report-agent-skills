@@ -5,6 +5,8 @@ description: Draft and revise formal academic essays and reports. Use for introd
 
 # Academic report writing
 
+Check authorship and translation limits before drafting, including when invoked alone. Where AI authorship is restricted, leave submission wording to the student. Provide diagnostic questions within permitted support. An executive report leads with the decision and consequences. A staff blog uses informative headings, plain language and actions. An integrated report connects answers without restating questions. Follow the actual task over a generic genre label. Audit each section for a judgement supported by the student's evidence.
+
 Write formal, clear, precise and evidence-based prose. Default to British academic English where the brief is silent; follow the user's language and institutional requirements. Read references/writing-guide.md.
 
 ## Process

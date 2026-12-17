@@ -8,6 +8,16 @@ I put together these skills to solve that problem. They cover the work that goes
 
 [Use with ChatGPT](#use-with-chatgpt-web) · [Install in your agent](#install-in-an-agent) · [Download all files](https://github.com/MN-company/academic-report-agent-skills/archive/refs/heads/main.zip)
 
+## Version 2 • What would move this draft up a band?
+
+Attach the current assignment, marking table and your work. Try this:
+
+> I am aiming for 80. Compare the relevant band with the one below it. Show me which passage already meets the higher description, where my reasoning falls short and which revision would matter most. Separate the marker’s words from your advice. Ask me to defend my conclusion.
+
+The five skills adapt to the task. No course profiles, preset word budgets or universal grade thresholds. If the rubric is missing, you get a provisional critique. Check what assistance your institution allows before sharing work.
+
+[Comparison protocol and limitations](tests/README.md)
+
 ## Quick start
 
 Already using an agent that supports skills? Install with Node.js:

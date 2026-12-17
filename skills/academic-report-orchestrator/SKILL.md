@@ -1,9 +1,11 @@
 ---
 name: academic-report-orchestrator
-description: Plan, coordinate and validate academic essays, research reports and case studies across disciplines. Use for interpreting assignments, choosing topics, defining research questions, planning sections, coordinating research and drafting, and preparing for submission.
+description: Plan, coordinate and validate academic essays, research reports and case studies across disciplines. Use for interpreting assignments, choosing topics, defining research questions, planning sections, coordinating research and drafting, and preparing for submission. Includes academic blogs and rubric coaching.
 ---
 
 # Academic report orchestration
+
+Read references/workflow.md for rubric comparisons. Derive audience, genre, eligibility, limits and allowed support from current evidence. Resolve conflicting limits explicitly. Distinguish assessment weight from rubric band. Do not draft when authorship is restricted. Compare adjacent descriptors and report observable gaps.
 
 Prioritise a focused, evidence-based answer to the actual question over length, fluency or advocacy. Never promise a mark. Read references/workflow.md for working templates.
 

@@ -22,3 +22,5 @@ Actual brief, rubric, lecturer directions and academic-integrity rules first. Re
 
 ## Operational additions
 Modular roles, evidence ledger, requirement matrix, comparison templates, independent review, severity classification and release gate; British academic English as a default; provenance, quantitative reasoning and source verification; generic source templates where institutional details are unspecified; tests. These are not official rubric criteria. No topic-specific strategy or conclusion is mandated.
+
+The rubric comparison workflow is an independent coaching method. Course documents and grade tables are not bundled.

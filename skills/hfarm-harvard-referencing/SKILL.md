@@ -5,6 +5,8 @@ description: Format and audit citations and reference lists according to the H-F
 
 # H-FARM Harvard referencing
 
+If the brief explicitly asks for a bibliography, retain its wording and check scope against the local guide. Flag unresolved conflicts. Audit source identity and claim support separately, including figure captions, data provenance and appendix-only works. Compare title, authors and identifier with primary records. A resolving link alone cannot verify a quotation. Track access dates actually observed.
+
 Use this variant only when relevant; Harvard has multiple variants. Follow explicit course directions if they supersede the general guide. Read references/harvard-rules.md for precise conventions, examples and uncertainties.
 
 ## Workflow
